@@ -38,19 +38,18 @@ Befunge-93.exe -tr -bps 32 5 reversestring.b93
 
 It is possible to provide an app.config file to override default configuration. This is used specifically in the Befunge-93 interpreter, as below - all configuration settings are self explanatory:
 
-<?xml version="1.0" encoding="utf-8" ?>
-<configuration>
-  <appSettings>
-	<add key="retainSourceEOL" value="false"/>
-	<add key="maxNumberLength" value="1"/>
-	<add key="trueValue" value="1"/>
-	<add key="falseValue" value="0"/>
-	<add key="torusColumns" value="80"/>
-	<add key="torusRows" value="25"/>
-  </appSettings>
-</configuration>
+    <?xml version="1.0" encoding="utf-8" ?>
+    <configuration>
+      <appSettings>
+	    <add key="retainSourceEOL" value="false"/>
+	    <add key="maxNumberLength" value="1"/>
+	    <add key="trueValue" value="1"/>
+	    <add key="falseValue" value="0"/>
+	    <add key="torusColumns" value="80"/>
+	    <add key="torusRows" value="25"/>
+      </appSettings>
+    </configuration>
  
-
 ### Brainfuck
 
 See the execution section for interpreter use. All standard commands supported, no extensions. Standard cell count is 30,000, an exception will be thrown if this is exceeded. 
@@ -63,7 +62,7 @@ See the execution section for interpreter use. All standard commands supported, 
 
 My own esoteric language, version 2.0 implements most of the spec - see specification at the esolang wiki. A prime number finder looks like this:
 
-+A)"Enter start: ",=cu!)"Primes <= ")cu(13(10@o*cu$!2=ca!@i*cu#!ca?0?^.n<ca1:ca:1?1?^.i)cu)" "@n<cu1*cu<!1^!o)"3 2"
+    +A)"Enter start: ",=cu!)"Primes <= ")cu(13(10@o*cu$!2=ca!@i*cu#!ca?0?^.n<ca1:ca:1?1?^.i)cu)" "@n<cu1*cu<!1^!o)"3 2"
 
 ### FALSE
 
@@ -89,40 +88,24 @@ Rosetta.f includes some examples, such as:
 
 Example statistics output:
 
-Hailstone sequence length of 27 is112
-Statistics
-rs == 1
+Hailstone sequence length of 27 is 112.
 
-Push == 3459
-
-Pop == 4239
-
-: == 3
-
-; == 224
-
-$ == 780
-
-. == 113
-
-> == 224
-
-& == 222
-
-% == 84
-
-* == 82
-
-+ == 193
-
-~ == 304
-
-? == 444
-
-! == 224
-
-/ == 140
-
-\# == 2
-
-\ == 223
+Statistics:
+    rs == 1
+    Push == 3459
+    Pop == 4239
+    : == 3
+    ; == 224
+    $ == 780
+    . == 113
+    > == 224
+    & == 222
+    % == 84
+    * == 82
+    + == 193
+    ~ == 304
+    ? == 444
+    ! == 224
+    / == 140
+    # == 2
+    \ == 223

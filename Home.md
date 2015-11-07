@@ -1,4 +1,4 @@
-Execution
+## Execution
 
 The current solution generates console apps (which are therefore the current download(s))  that interprets possibly multiple command line arguments as source code files or arguments. For example, assuming thor.f and zeus.f contain False source, to execute them, one would use the form:
 
@@ -6,7 +6,7 @@ FalseInterpterer thor.f zeus.f
 
 And similarly for other supported languages. 
 
-Options
+### Options
 
 -d toggles debug file generation mode (not advised for general use)
 
@@ -22,23 +22,21 @@ Options
 
 -n disable the banner display when the interpreter starts
 
-Example 1:
+### Example 1:
 
 Execute two Brainfuck programs, the first one with step mode active, the second with step mode toggled off:
 
 BrainFuckInterpterer -s loop.bf -s fibonacci.bf
 
-Example 2:
+### Example 2:
 
 Breakpoint the Befunge-93 program 'reversestring.b93', just at the point it self modifies the torus with a character from the reversed string (there is no visible output from this program after all):
 
 Befunge-93.exe -tr -bps 32 5 reversestring.b93
 
-Configuration
+## Configuration
 
 It is possible to provide an app.config file to override default configuration. This is used specifically in the Befunge-93 interpreter, as below - all configuration settings are self explanatory:
-
- 
 
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
@@ -53,21 +51,21 @@ It is possible to provide an app.config file to override default configuration. 
 </configuration>
  
 
-Brainfuck
+### Brainfuck
 
 See the execution section for interpreter use. All standard commands supported, no extensions. Standard cell count is 30,000, an exception will be thrown if this is exceeded. 
 
-Befunge-93
+### Befunge-93
 
 See the execution section for interpreter use. All standard commands supported, no extensions. Some defects still present.
 
-WARP
+### WARP
 
 My own esoteric language, version 2.0 implements most of the spec - see specification at the esolang wiki. A prime number finder looks like this:
 
 +A)"Enter start: ",=cu!)"Primes <= ")cu(13(10@o*cu$!2=ca!@i*cu#!ca?0?^.n<ca1:ca:1?1?^.i)cu)" "@n<cu1*cu<!1^!o)"3 2"
 
-FALSE
+### FALSE
 
 Language, extensions and examples
 
@@ -125,6 +123,6 @@ $ == 780
 
 / == 140
 
-# == 2
+\# == 2
 
 \ == 223
